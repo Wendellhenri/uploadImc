@@ -1,4 +1,4 @@
-const peso = 66;
+const peso = 75;
 const altura = 1.65;
 const imc = Number((peso / (altura * altura)).toFixed(2));
 
